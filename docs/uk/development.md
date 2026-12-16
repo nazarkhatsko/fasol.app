@@ -40,6 +40,46 @@ git push origin v1.0.0
 
 Посилання на завантаження й однорядковий інсталятор завжди ведуть на найновіший реліз.
 
+## Повідомлення комітів
+
+Один коміт — одна логічна зміна. Історія має читатися як список змін.
+
+**Заголовок**
+
+- Англійською, наказовим способом, з великої літери, без крапки в кінці: *Add a flashcard quiz*, а не *Added…* чи *adds…*.
+- Без префіксів типу (`feat:`, `fix:`, `chore:`).
+- Не довше 72 символів; краще до 65.
+- Пишіть, що змінюється для користувача, а не як: *Bring windows to the front when opened from the menu bar*.
+- Якщо зміна стосується одного екрана чи частини, можна почати з неї: *Settings: list each interface language once*.
+
+**Тіло** (для дрібних змін необов’язкове) — після порожнього рядка, з переносом на 72 символах:
+
+- **Текст** для виправлення чи однієї ідеї: що було не так, чому і що тепер.
+- **Пункти** (`- `) для більшої зміни, по одному на модуль чи функцію, `Module: what changed`. Документацію, рядки чи скриншоти згадайте в останньому пункті.
+
+**Підпис** — коміти, написані з Claude, закінчуються порожнім рядком і:
+
+```
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+```
+
+Приклади:
+
+```
+Show the quiz inside the main window
+
+- MainView hosts the library and practice, switched from the title bar
+- Drop the separate practice window
+- Docs updated
+```
+
+```
+Settings: list each interface language once
+
+Bundle.localizations returned every language twice (Info.plist plus
+.lproj folders), so the App language menu showed duplicates.
+```
+
 ## Архітектура
 
 Fasol — Swift-пакет, поділений на шари. Кожен модуль залежить лише від шарів вище, тож модель нічого не знає про AppKit, а екран — про вікна.

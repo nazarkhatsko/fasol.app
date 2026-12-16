@@ -40,6 +40,46 @@ git push origin v1.0.0
 
 The download link and the one-line installer always point to the newest release.
 
+## Commit messages
+
+One commit per logical change. The history should read like a changelog.
+
+**Subject line**
+
+- English, imperative mood, sentence case, no trailing period: *Add a flashcard quiz*, not *Added…* or *adds…*.
+- No type prefixes (`feat:`, `fix:`, `chore:`).
+- At most 72 characters; aim for 65.
+- Say what changes for the user rather than how: *Bring windows to the front when opened from the menu bar*.
+- When the change stays inside one screen or area, it may start with that area: *Settings: list each interface language once*.
+
+**Body** (optional for small changes) after a blank line, wrapped at 72 characters:
+
+- **Prose** for a fix or a single idea: what was wrong, why, and what happens now.
+- **Bullets** (`- `) for a larger change, one per module or feature, `Module: what changed`. Mention docs, strings or screenshots in the last bullet.
+
+**Trailer** — commits written with Claude end with a blank line and:
+
+```
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+```
+
+Examples:
+
+```
+Show the quiz inside the main window
+
+- MainView hosts the library and practice, switched from the title bar
+- Drop the separate practice window
+- Docs updated
+```
+
+```
+Settings: list each interface language once
+
+Bundle.localizations returned every language twice (Info.plist plus
+.lproj folders), so the App language menu showed duplicates.
+```
+
 ## Architecture
 
 Fasol is a Swift package split into layers. Each module depends only on the layers above it, so the model knows nothing about AppKit and a screen knows nothing about windows.
