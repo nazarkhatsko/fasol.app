@@ -42,6 +42,8 @@ git push origin v1.0.0
 
 Посилання на завантаження й однорядковий інсталятор завжди ведуть на найновіший реліз.
 
+Вікно DMG (фон, розташування іконок, іконку диска) налаштовує [`dmgbuild`](https://github.com/dmgbuild/dmgbuild), який `package.sh` встановлює в `build/.dmgbuild`. Фон малює [`make_dmg_background.swift`](../../scripts/make_dmg_background.swift), а розкладка — у [`dmg_settings.py`](../../scripts/dmg_settings.py). Без `dmgbuild` збирається звичайний DMG.
+
 ## Повідомлення комітів
 
 Один коміт — одна логічна зміна. Історія має читатися як список змін.

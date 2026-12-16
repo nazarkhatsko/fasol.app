@@ -42,6 +42,8 @@ git push origin v1.0.0
 
 The download link and the one-line installer always point to the newest release.
 
+The DMG window (background, icon positions, disk icon) is laid out by [`dmgbuild`](https://github.com/dmgbuild/dmgbuild), which `package.sh` installs into `build/.dmgbuild`. The background is drawn by [`make_dmg_background.swift`](../../scripts/make_dmg_background.swift) and the layout lives in [`dmg_settings.py`](../../scripts/dmg_settings.py). Without `dmgbuild` a plain DMG is made.
+
 ## Commit messages
 
 One commit per logical change. The history should read like a changelog.
