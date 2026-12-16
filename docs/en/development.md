@@ -1,4 +1,4 @@
-<sub>[← Fasol](../../README.md) · [Guide](guide.md) · [Troubleshooting](troubleshooting.md) · **Development** · [Українська](../uk/development.md)</sub>
+<sub>[← Fasol](../../README.md) · [Guide](guide.md) · [Install](install.md) · [Troubleshooting](troubleshooting.md) · **Development** · [Українська](../uk/development.md)</sub>
 
 # 🛠 Development
 
@@ -28,7 +28,17 @@ Environment variables: `CONFIG=debug`, `VERSION=1.2.0`, `ARCHS="arm64 x86_64"`, 
 The app is signed with the hardened runtime and the `com.apple.security.device.audio-input` entitlement
 ([`Resources/Fasol.entitlements`](../../Resources/Fasol.entitlements)). Without it macOS silently gives the app no microphone.
 
-**CI:** [`ci.yml`](../../.github/workflows/ci.yml) checks the translations, runs the tests and builds the packages on every push to `main` and every pull request.
+## Releases
+
+- **CI:** [`ci.yml`](../../.github/workflows/ci.yml) checks the translations, runs the tests and builds the packages on every push to `main` and every pull request.
+- **Release:** [`release.yml`](../../.github/workflows/release.yml) runs when a `v*` tag is pushed or a release is published. It runs the tests, builds a universal app and attaches `Fasol.dmg`, `Fasol-<version>.dmg`, `Fasol-<version>.zip` and `SHA256SUMS.txt`.
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+The download link and the one-line installer always point to the newest release.
 
 ## Architecture
 

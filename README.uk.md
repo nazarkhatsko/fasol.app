@@ -8,7 +8,11 @@
 Ніжний застосунок для macOS: програє мелодію, а потім слухає, як ви граєте її на піаніно,<br>
 і підказує, чи влучили ви в кожну ноту. Без інтернету, приватно.
 
-<sub>macOS 15+ · Apple silicon та Intel</sub>
+<br>
+
+<a href="https://github.com/nazarkhatsko/fasol.app/releases/latest/download/Fasol.dmg"><img src="https://img.shields.io/badge/Завантажити_для_macOS-C07F88?style=for-the-badge&logo=apple&logoColor=white" alt="Завантажити для macOS" height="44"></a>
+
+<sub>macOS 15+ · Apple silicon та Intel · [Усі релізи](https://github.com/nazarkhatsko/fasol.app/releases)</sub>
 
 </div>
 
@@ -39,17 +43,17 @@ Fasol слухає через мікрофон і показує наступн�
 
 <div align="center">
 
-**Зібрати й встановити** (потрібен Xcode або його Command Line Tools):
+**Або встановіть через Термінал:**
 
 </div>
 
 ```bash
-git clone https://github.com/nazarkhatsko/fasol.app.git && cd fasol.app && make install
+curl -fsSL https://raw.githubusercontent.com/nazarkhatsko/fasol.app/main/scripts/remote-install.sh | bash
 ```
 
 <div align="center">
 
-[📖 Посібник](docs/uk/guide.md) · [🩺 Якщо щось не так](docs/uk/troubleshooting.md) · [🛠 Розробка](docs/uk/development.md)
+[📖 Посібник](docs/uk/guide.md) · [🚀 Встановлення](docs/uk/install.md) · [🩺 Якщо щось не так](docs/uk/troubleshooting.md) · [🛠 Розробка](docs/uk/development.md)
 
 [English](README.md) · **Українська**
 

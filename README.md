@@ -8,7 +8,11 @@
 A gentle macOS app that plays a melody, then listens to you play it on your piano<br>
 and tells you whether each note was right. Offline, private.
 
-<sub>macOS 15+ · Apple silicon & Intel</sub>
+<br>
+
+<a href="https://github.com/nazarkhatsko/fasol.app/releases/latest/download/Fasol.dmg"><img src="https://img.shields.io/badge/Download_for_macOS-C07F88?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS" height="44"></a>
+
+<sub>macOS 15+ · Apple silicon & Intel · [All releases](https://github.com/nazarkhatsko/fasol.app/releases)</sub>
 
 </div>
 
@@ -39,17 +43,17 @@ Up to three stars per melody. Nothing you play leaves your Mac.
 
 <div align="center">
 
-**Build and install** (needs Xcode or its Command Line Tools):
+**Or install from Terminal:**
 
 </div>
 
 ```bash
-git clone https://github.com/nazarkhatsko/fasol.app.git && cd fasol.app && make install
+curl -fsSL https://raw.githubusercontent.com/nazarkhatsko/fasol.app/main/scripts/remote-install.sh | bash
 ```
 
 <div align="center">
 
-[📖 Guide](docs/en/guide.md) · [🩺 Troubleshooting](docs/en/troubleshooting.md) · [🛠 Development](docs/en/development.md)
+[📖 Guide](docs/en/guide.md) · [🚀 Install](docs/en/install.md) · [🩺 Troubleshooting](docs/en/troubleshooting.md) · [🛠 Development](docs/en/development.md)
 
 **English** · [Українська](README.uk.md)
 

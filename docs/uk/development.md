@@ -1,4 +1,4 @@
-<sub>[← Fasol](../../README.uk.md) · [Посібник](guide.md) · [Якщо щось не так](troubleshooting.md) · **Розробка** · [English](../en/development.md)</sub>
+<sub>[← Fasol](../../README.uk.md) · [Посібник](guide.md) · [Встановлення](install.md) · [Якщо щось не так](troubleshooting.md) · **Розробка** · [English](../en/development.md)</sub>
 
 # 🛠 Розробка
 
@@ -28,7 +28,17 @@ make install
 Застосунок підписується з hardened runtime і правом `com.apple.security.device.audio-input`
 ([`Resources/Fasol.entitlements`](../../Resources/Fasol.entitlements)). Без нього macOS мовчки не дає застосунку мікрофон.
 
-**CI:** [`ci.yml`](../../.github/workflows/ci.yml) перевіряє переклади, запускає тести й збирає пакети для кожного пушу в `main` і кожного pull request.
+## Релізи
+
+- **CI:** [`ci.yml`](../../.github/workflows/ci.yml) перевіряє переклади, запускає тести й збирає пакети для кожного пушу в `main` і кожного pull request.
+- **Release:** [`release.yml`](../../.github/workflows/release.yml) запускається, коли пушиться тег `v*` або публікується реліз. Запускає тести, збирає універсальний застосунок і додає до релізу `Fasol.dmg`, `Fasol-<версія>.dmg`, `Fasol-<версія>.zip` та `SHA256SUMS.txt`.
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+Посилання на завантаження й однорядковий інсталятор завжди ведуть на найновіший реліз.
 
 ## Архітектура
 
