@@ -1,0 +1,142 @@
+/* Українська */
+
+/* menu */
+"menu.about" = "Про Fasol";
+"menu.settings" = "Налаштування…";
+"menu.hide" = "Сховати Fasol";
+"menu.hideOthers" = "Сховати інші";
+"menu.quit" = "Вийти з Fasol";
+"menu.file" = "Файл";
+"menu.library" = "Показати бібліотеку";
+"menu.closeWindow" = "Закрити вікно";
+"menu.edit" = "Редагування";
+"menu.undo" = "Скасувати";
+"menu.redo" = "Повторити";
+"menu.cut" = "Вирізати";
+"menu.copy" = "Копіювати";
+"menu.paste" = "Вставити";
+"menu.selectAll" = "Вибрати все";
+"menu.practice" = "Практика";
+"menu.listen" = "Прослухати мелодію";
+"menu.startStop" = "Почати або зупинити гру";
+"menu.restart" = "Почати спочатку";
+"menu.hint" = "Зіграти наступну ноту";
+"menu.window" = "Вікно";
+"menu.minimize" = "Згорнути";
+
+/* level */
+"level.beginner" = "Перші кроки";
+"level.easy" = "Легкі п’єси";
+"level.intermediate" = "Трохи складніше";
+
+/* notes */
+"notes.solfege" = "До Ре Мі Фа Соль Ля Сі";
+
+/* melody */
+"melody.cMajorScale" = "Гама до мажор";
+"melody.fiveFingers" = "П’ять пальчиків";
+"melody.maryLamb" = "У Марічки є ягнятко";
+"melody.twinkle" = "Ти світи, зірочко мала";
+"melody.frereJacques" = "Брате Якове";
+"melody.odeToJoy" = "Ода до радості";
+"melody.lullaby" = "Колискова";
+"melody.shchedryk" = "Щедрик";
+"melody.jingleBells" = "Jingle Bells";
+"melody.happyBirthday" = "З днем народження";
+"melody.furElise" = "До Елізи";
+
+/* composer */
+"composer.exercise" = "Вправа";
+"composer.traditional" = "Народна";
+"composer.beethoven" = "Людвіг ван Бетховен";
+"composer.brahms" = "Йоганнес Брамс";
+"composer.leontovych" = "Микола Леонтович";
+"composer.pierpont" = "Джеймс Лорд Пірпонт";
+"composer.hill" = "Петті та Мілдред Гілл";
+
+/* library */
+"library.tagline" = "Піаніно, нота за нотою";
+"library.stars" = "%lld з %lld зірок";
+
+/* practice */
+"practice.mode.wait" = "Чекати мене";
+"practice.mode.wait.hint" = "Музика чекає на кожну правильну ноту — не поспішайте.";
+"practice.mode.tempo" = "У темпі";
+"practice.mode.tempo.hint" = "Музика йде у своєму темпі. Грайте кожну ноту, коли вона засвітиться.";
+"practice.listen" = "Прослухати";
+"practice.stopDemo" = "Зупинити";
+"practice.start" = "Почати грати";
+"practice.stop" = "Зупинити";
+"practice.restart" = "Почати спочатку";
+"practice.hint" = "Зіграй мені наступну ноту";
+"practice.speed" = "Швидкість";
+"practice.nextNote" = "Наступна нота";
+"practice.youPlayed" = "Ви зіграли";
+"practice.listening" = "Слухаю…";
+"practice.silence" = "Натисніть клавішу на піаніно";
+"practice.countIn" = "Приготуйтеся…";
+"practice.demoPlaying" = "Послухайте, як це звучить";
+"practice.idle.title" = "Готові, коли ви готові";
+"practice.idle.body" = "Спершу прослухайте мелодію, потім натисніть «Почати» і зіграйте її на піаніно. Fasol слухає через мікрофон.";
+"practice.correct" = "Чудово!";
+"practice.tryAgain" = "Не зовсім — ще раз";
+"practice.missed" = "Пропущено — грайте далі";
+"practice.flat" = "трохи нижче";
+"practice.sharp" = "трохи вище";
+"practice.inTune" = "чисто";
+"practice.progress" = "Нота %lld з %lld";
+"practice.keyboardHelp" = "Натисніть клавішу, щоб почути її";
+
+/* results */
+"results.title" = "Браво!";
+"results.titleKeepGoing" = "Гарна гра";
+"results.accuracy" = "точність";
+"results.clean" = "чисто";
+"results.afterMistakes" = "з помилками";
+"results.missed" = "пропущено";
+"results.newBest" = "Новий особистий рекорд";
+"results.again" = "Ще раз";
+"results.next" = "Наступна мелодія";
+"results.praise3" = "Чудово зіграно — кожна нота на своєму місці.";
+"results.praise2" = "Дуже добре. Ще кілька разів — і мелодія ваша.";
+"results.praise1" = "Гарний початок. Спробуйте повільнішу швидкість, щоб відшліфувати.";
+"results.praise0" = "Кожен піаніст починав саме так. Прослухайте ще раз і спробуйте знову.";
+
+/* mic */
+"mic.denied.title" = "Fasol не чує вашого піаніно";
+"mic.denied.body" = "Дозвольте доступ до мікрофона в Системних параметрах, щоб Fasol міг перевіряти ноти.";
+"mic.openSettings" = "Відкрити Системні параметри";
+"mic.noInput" = "Мікрофон не знайдено.";
+
+/* settings */
+"settings.title" = "Налаштування";
+"settings.section.practice" = "Практика";
+"settings.notation" = "Назви нот";
+"settings.notation.letters" = "C D E";
+"settings.notation.solfege" = "До Ре Мі";
+"settings.mode" = "Режим";
+"settings.speed" = "Швидкість";
+"settings.showKeyNames" = "Показувати назви нот на клавіатурі";
+"settings.section.listening" = "Слухання";
+"settings.strictness" = "Точність висоти";
+"settings.strictness.gentle" = "М’яка";
+"settings.strictness.normal" = "Звичайна";
+"settings.strictness.strict" = "Сувора";
+"settings.anyOctave" = "Зараховувати правильну ноту в будь-якій октаві";
+"settings.referencePitch" = "Стрій (Ля першої октави)";
+"settings.listening.footer" = "«М’яка» зараховує ноту, якщо вона ближча до правильної клавіші, ніж до сусідніх — найкраще для домашніх піаніно. «Будь-яка октава» допомагає, коли мікрофон ноутбука чує піаніно на октаву вище чи нижче.";
+"settings.section.interface" = "Інтерфейс";
+"settings.appearance" = "Вигляд";
+"settings.appearance.system" = "Авто";
+"settings.appearance.light" = "Світлий";
+"settings.appearance.dark" = "Темний";
+"settings.appLanguage" = "Мова застосунку";
+"settings.appLanguage.system" = "Автоматично (%@)";
+"settings.restartNeeded" = "Перезапустіть Fasol, щоб змінити мову.";
+"settings.restart" = "Перезапустити";
+"settings.section.progress" = "Прогрес";
+"settings.resetProgress" = "Скинути зірки…";
+"settings.resetConfirm" = "Скинути зірки всіх мелодій?";
+"settings.resetConfirm.body" = "Цю дію не можна скасувати.";
+"settings.reset" = "Скинути";
+"settings.cancel" = "Скасувати";

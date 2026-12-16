@@ -1,0 +1,143 @@
+/* English — generated from Sources/UI/Strings.swift by scripts/strings.py. Do not edit by hand.
+   Copy this file to <language>.lproj/Localizable.strings to start a new translation. */
+
+/* menu */
+"menu.about" = "About Fasol";
+"menu.settings" = "Settings…";
+"menu.hide" = "Hide Fasol";
+"menu.hideOthers" = "Hide Others";
+"menu.quit" = "Quit Fasol";
+"menu.file" = "File";
+"menu.library" = "Show Library";
+"menu.closeWindow" = "Close Window";
+"menu.edit" = "Edit";
+"menu.undo" = "Undo";
+"menu.redo" = "Redo";
+"menu.cut" = "Cut";
+"menu.copy" = "Copy";
+"menu.paste" = "Paste";
+"menu.selectAll" = "Select All";
+"menu.practice" = "Practice";
+"menu.listen" = "Listen to the Melody";
+"menu.startStop" = "Start or Stop Playing";
+"menu.restart" = "Start Over";
+"menu.hint" = "Play the Next Note";
+"menu.window" = "Window";
+"menu.minimize" = "Minimize";
+
+/* level */
+"level.beginner" = "First Steps";
+"level.easy" = "Easy Pieces";
+"level.intermediate" = "A Little Harder";
+
+/* notes */
+"notes.solfege" = "Do Re Mi Fa Sol La Si";
+
+/* melody */
+"melody.cMajorScale" = "C Major Scale";
+"melody.fiveFingers" = "Five Fingers";
+"melody.maryLamb" = "Mary Had a Little Lamb";
+"melody.twinkle" = "Twinkle, Twinkle, Little Star";
+"melody.frereJacques" = "Frère Jacques";
+"melody.odeToJoy" = "Ode to Joy";
+"melody.lullaby" = "Lullaby";
+"melody.shchedryk" = "Shchedryk";
+"melody.jingleBells" = "Jingle Bells";
+"melody.happyBirthday" = "Happy Birthday";
+"melody.furElise" = "Für Elise";
+
+/* composer */
+"composer.exercise" = "Exercise";
+"composer.traditional" = "Traditional";
+"composer.beethoven" = "Ludwig van Beethoven";
+"composer.brahms" = "Johannes Brahms";
+"composer.leontovych" = "Mykola Leontovych";
+"composer.pierpont" = "James Lord Pierpont";
+"composer.hill" = "Patty & Mildred Hill";
+
+/* library */
+"library.tagline" = "Piano, one note at a time";
+"library.stars" = "%lld of %lld stars";
+
+/* practice */
+"practice.mode.wait" = "Wait for me";
+"practice.mode.wait.hint" = "The music waits for each right note — take your time.";
+"practice.mode.tempo" = "Keep tempo";
+"practice.mode.tempo.hint" = "The music keeps its pace. Play each note when it lights up.";
+"practice.listen" = "Listen";
+"practice.stopDemo" = "Stop";
+"practice.start" = "Start Playing";
+"practice.stop" = "Stop";
+"practice.restart" = "Start over";
+"practice.hint" = "Play the next note for me";
+"practice.speed" = "Speed";
+"practice.nextNote" = "Next note";
+"practice.youPlayed" = "You played";
+"practice.listening" = "Listening…";
+"practice.silence" = "Play a key on your piano";
+"practice.countIn" = "Get ready…";
+"practice.demoPlaying" = "Listen to how it sounds";
+"practice.idle.title" = "Ready when you are";
+"practice.idle.body" = "Listen to the melody first, then press Start and play it on your piano. Fasol listens through the microphone.";
+"practice.correct" = "Lovely!";
+"practice.tryAgain" = "Not quite — try again";
+"practice.missed" = "Missed — keep going";
+"practice.flat" = "a little low";
+"practice.sharp" = "a little high";
+"practice.inTune" = "in tune";
+"practice.progress" = "Note %lld of %lld";
+"practice.keyboardHelp" = "Click a key to hear it";
+
+/* results */
+"results.title" = "Bravo!";
+"results.titleKeepGoing" = "Well played";
+"results.accuracy" = "accuracy";
+"results.clean" = "clean";
+"results.afterMistakes" = "with slips";
+"results.missed" = "missed";
+"results.newBest" = "New personal best";
+"results.again" = "Play Again";
+"results.next" = "Next Melody";
+"results.praise3" = "Beautifully played — every note in its place.";
+"results.praise2" = "Very nice. A few more times and it's yours.";
+"results.praise1" = "A good start. Try the slower speed to polish it.";
+"results.praise0" = "Every pianist starts here. Listen once more and try again.";
+
+/* mic */
+"mic.denied.title" = "Fasol can't hear your piano";
+"mic.denied.body" = "Allow microphone access in System Settings so Fasol can check your notes.";
+"mic.openSettings" = "Open System Settings";
+"mic.noInput" = "No microphone found.";
+
+/* settings */
+"settings.title" = "Settings";
+"settings.section.practice" = "Practice";
+"settings.notation" = "Note names";
+"settings.notation.letters" = "C D E";
+"settings.notation.solfege" = "Do Re Mi";
+"settings.mode" = "Mode";
+"settings.speed" = "Speed";
+"settings.showKeyNames" = "Show note names on the keyboard";
+"settings.section.listening" = "Listening";
+"settings.strictness" = "Pitch accuracy";
+"settings.strictness.gentle" = "Gentle";
+"settings.strictness.normal" = "Normal";
+"settings.strictness.strict" = "Strict";
+"settings.anyOctave" = "Accept the right note in any octave";
+"settings.referencePitch" = "Tuning (A4)";
+"settings.listening.footer" = "“Gentle” accepts any note that is closer to the right key than to its neighbours — best for home pianos. Any octave helps when a laptop microphone hears the piano an octave off.";
+"settings.section.interface" = "Interface";
+"settings.appearance" = "Appearance";
+"settings.appearance.system" = "Auto";
+"settings.appearance.light" = "Light";
+"settings.appearance.dark" = "Dark";
+"settings.appLanguage" = "App language";
+"settings.appLanguage.system" = "Automatic (%@)";
+"settings.restartNeeded" = "Restart Fasol to switch the language.";
+"settings.restart" = "Restart Now";
+"settings.section.progress" = "Progress";
+"settings.resetProgress" = "Reset Stars…";
+"settings.resetConfirm" = "Reset every melody's stars?";
+"settings.resetConfirm.body" = "This can't be undone.";
+"settings.reset" = "Reset";
+"settings.cancel" = "Cancel";
