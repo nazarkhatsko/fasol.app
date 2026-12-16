@@ -13,7 +13,7 @@ echo "▸ Stopping the running $APP_NAME (if any)…"
 pkill -x "$APP_NAME" 2>/dev/null || true
 sleep 0.5
 
-echo "▸ Installing into $DEST…"
+echo "▸ Installing into ${DEST}…"
 mkdir -p "$DEST"
 rm -rf "$DEST/$APP_NAME.app"
 ditto "$ROOT/build/$APP_NAME.app" "$DEST/$APP_NAME.app"

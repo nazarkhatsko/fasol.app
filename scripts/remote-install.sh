@@ -31,7 +31,7 @@ fi
 
 URL="${FASOL_ZIP_URL:-}"
 if [[ -z "$URL" ]]; then
-    info "Looking up the $VERSION release of $REPO…"
+    info "Looking up the $VERSION release of ${REPO}…"
     URL="$(curl -fsSL "$API" | grep -o '"browser_download_url": *"[^"]*\.zip"' | head -n1 | sed -E 's/.*"(https[^"]+)"/\1/')" \
         || fail "Couldn't reach GitHub."
 fi
@@ -45,7 +45,7 @@ curl -fL --progress-bar "$URL" -o "$TMP/$APP_NAME.zip"
 ditto -x -k "$TMP/$APP_NAME.zip" "$TMP"
 [[ -d "$TMP/$APP_NAME.app" ]] || fail "The archive doesn't contain $APP_NAME.app."
 
-info "Installing into $DEST…"
+info "Installing into ${DEST}…"
 pkill -x "$APP_NAME" 2>/dev/null && sleep 0.5 || true
 mkdir -p "$DEST"
 rm -rf "$DEST/$APP_NAME.app"
