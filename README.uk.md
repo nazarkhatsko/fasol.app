@@ -1,3 +1,5 @@
+<p align="right"><sub>🌐 <a href="README.md">English</a> · <b>Українська</b></sub></p>
+
 <div align="center">
 
 <img src="docs/images/icon.png" alt="Іконка Fasol" width="128">
@@ -54,7 +56,5 @@ curl -fsSL https://raw.githubusercontent.com/nazarkhatsko/fasol.app/main/scripts
 <div align="center">
 
 [📖 Посібник](docs/uk/guide.md) · [🚀 Встановлення](docs/uk/install.md) · [🩺 Якщо щось не так](docs/uk/troubleshooting.md) · [🛠 Розробка](docs/uk/development.md)
-
-[English](README.md) · **Українська**
 
 </div>

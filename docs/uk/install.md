@@ -1,4 +1,6 @@
-<sub>[← Fasol](../../README.uk.md) · [Посібник](guide.md) · **Встановлення** · [Якщо щось не так](troubleshooting.md) · [Розробка](development.md) · [English](../en/install.md)</sub>
+<p align="right"><sub>🌐 <a href="../en/install.md">English</a> · <b>Українська</b></sub></p>
+
+<sub>[← Fasol](../../README.uk.md) · [Посібник](guide.md) · **Встановлення** · [Якщо щось не так](troubleshooting.md) · [Розробка](development.md)</sub>
 
 # 🚀 Встановлення
 

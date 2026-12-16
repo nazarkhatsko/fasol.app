@@ -1,4 +1,6 @@
-<sub>[← Fasol](../../README.md) · [Guide](guide.md) · [Install](install.md) · [Troubleshooting](troubleshooting.md) · **Development** · [Українська](../uk/development.md)</sub>
+<p align="right"><sub>🌐 <b>English</b> · <a href="../uk/development.md">Українська</a></sub></p>
+
+<sub>[← Fasol](../../README.md) · [Guide](guide.md) · [Install](install.md) · [Troubleshooting](troubleshooting.md) · **Development**</sub>
 
 # 🛠 Development
 
